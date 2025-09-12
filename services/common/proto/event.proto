@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package common;
+
+option go_package = "./";
+
+message Event {
+  string id = 1;
+  string user_id = 2;
+  string event_type = 3;
+  string payload = 4;
+  string created_at = 5;
+}
