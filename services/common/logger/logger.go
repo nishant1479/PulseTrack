@@ -13,7 +13,6 @@ func Init() {
 		panic(err)
 	}
 }
-
 func Sync() {
 	_ = Log.Sync()
 }
